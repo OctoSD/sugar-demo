@@ -56,13 +56,20 @@
       letter-spacing: 0.03em;
     }
     .note {
-      font-size: 12px;
-      color: rgba(255,255,255,0.38);
-      margin-bottom: 36px;
+      font-size: 13px;
+      color: #E8C547;
+      background: rgba(201,162,39,0.08);
+      border: 1px solid rgba(201,162,39,0.35);
+      border-radius: 10px;
+      padding: 10px 16px;
+      margin-bottom: 32px;
       text-align: center;
-      max-width: 620px;
+      max-width: 640px;
       line-height: 1.55;
+      font-weight: 500;
+      letter-spacing: 0.01em;
     }
+    .note strong { color: #F4D878; font-weight: 700; }
 
     /* Billing toggle */
     .billing-toggle {
@@ -173,10 +180,13 @@
       letter-spacing: 0;
     }
     .plan-price-ars-ref {
-      font-size: 11px;
-      color: rgba(255,255,255,0.42);
-      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.88);
+      margin-bottom: 10px;
+      letter-spacing: 0.01em;
     }
+    .plan-price-ars-ref .ars-amount { font-weight: 800; }
     .anual-benefits {
       display: none;
       flex-direction: column;
@@ -297,17 +307,18 @@
     /* Aclaración display */
     .display-note {
       width: 100%;
-      background: rgba(255,255,255,0.03);
-      border: 1px solid rgba(255,255,255,0.08);
+      background: rgba(201,162,39,0.08);
+      border: 1px solid rgba(201,162,39,0.4);
       border-radius: 12px;
-      padding: 16px 20px;
-      font-size: 12px;
-      line-height: 1.6;
-      color: rgba(255,255,255,0.6);
+      padding: 18px 22px;
+      font-size: 14px;
+      line-height: 1.65;
+      color: #F0D978;
       margin-bottom: 36px;
       text-align: center;
+      font-weight: 500;
     }
-    .display-note strong { color: rgba(255,255,255,0.85); font-weight: 700; }
+    .display-note strong { color: #FFE590; font-weight: 800; }
 
     /* FAQ / bottom */
     .faq {
@@ -384,7 +395,7 @@
 
     <div class="logo">Sugar</div>
     <div class="subtitle">Planes para clubes de cannabis medicinal (REPROCANN)</div>
-    <div class="note">Los precios se expresan en dólares de referencia. El cobro se realiza siempre en pesos argentinos al tipo de cambio oficial BNA vigente.</div>
+    <div class="note"><strong>Precios en USD de referencia.</strong> El cobro se realiza siempre en <strong>pesos argentinos</strong> al tipo de cambio oficial BNA vigente.</div>
 
     <!-- Billing toggle -->
     <div class="billing-toggle">
@@ -424,8 +435,8 @@
         <div class="featured-badge">Más elegido</div>
         <span class="plan-emoji">🌿</span>
         <div class="plan-name" style="color:#52B788">Brote</div>
-        <div class="plan-price" style="color:#52B788"><span id="brote-usd">USD 30</span><span class="period" id="brote-period">/mes</span></div>
-        <div class="plan-price-ars-ref" id="brote-ars">Ref. ARS 48.750/mes · TC oficial BNA</div>
+        <div class="plan-price" style="color:#52B788"><span id="brote-usd">USD 45</span><span class="period" id="brote-period">/mes</span></div>
+        <div class="plan-price-ars-ref" id="brote-ars" style="color:#95D5B2"><span class="ars-amount">ARS 73.125</span>/mes · ref. TC oficial BNA</div>
         <div class="anual-benefits" id="brote-benefits">
           <span class="benefit-chip">✓ 2 meses sin cargo</span>
           <span class="benefit-chip">✓ Precio congelado 12 meses</span>
@@ -449,7 +460,7 @@
         <span class="plan-emoji">🏭</span>
         <div class="plan-name" style="color:#F59E0B">Planta Full</div>
         <div class="plan-price" style="color:#F59E0B"><span id="full-usd">USD 90</span><span class="period" id="full-period">/mes</span></div>
-        <div class="plan-price-ars-ref" id="full-ars">Ref. ARS 146.250/mes · TC oficial BNA</div>
+        <div class="plan-price-ars-ref" id="full-ars" style="color:#FBBF24"><span class="ars-amount">ARS 146.250</span>/mes · ref. TC oficial BNA</div>
         <div class="anual-benefits" id="full-benefits">
           <span class="benefit-chip">✓ 2 meses sin cargo</span>
           <span class="benefit-chip">✓ Precio congelado 12 meses</span>
@@ -473,7 +484,7 @@
     <!-- Aclaración display USD/ARS -->
     <div class="display-note">
       <strong>Los precios se expresan en dólares de referencia.</strong><br>
-      El cobro se realiza siempre en pesos argentinos al tipo de cambio oficial BNA vigente. El TC se actualiza el 1° de cada mes; si la variación mensual supera 10%, se avisa con 15 días de anticipación.
+      El cobro se realiza siempre en <strong>pesos argentinos</strong> al tipo de cambio oficial BNA vigente. El TC se actualiza el 1° de cada mes.
     </div>
 
     <!-- Comparison table -->
@@ -498,13 +509,13 @@
           <tr>
             <td>Precio mensual (USD)</td>
             <td>Gratis</td>
-            <td class="featured-col" style="color:rgba(82,183,136,0.9);font-weight:700">USD 30</td>
+            <td class="featured-col" style="color:rgba(82,183,136,0.9);font-weight:700">USD 45</td>
             <td>USD 90</td>
           </tr>
           <tr>
             <td>Precio anual (USD)</td>
             <td>Gratis</td>
-            <td class="featured-col" style="color:rgba(82,183,136,0.9);font-weight:700">USD 300</td>
+            <td class="featured-col" style="color:rgba(82,183,136,0.9);font-weight:700">USD 450</td>
             <td>USD 900</td>
           </tr>
           <tr>
@@ -611,12 +622,12 @@
     // Pricing v1 vigente — TC oficial BNA = 1.625 ARS/USD (2026-11-28, se actualiza el 1° de cada mes)
     const pricing = {
       brote: {
-        mensual: { usd: 'USD 30', period: '/mes',  ars: 'Ref. ARS 48.750/mes · TC oficial BNA' },
-        anual:   { usd: 'USD 300', period: '/año', ars: 'Ref. ARS 487.500/año · TC oficial BNA' }
+        mensual: { usd: 'USD 45', period: '/mes',  ars: '<span class="ars-amount">ARS 73.125</span>/mes · ref. TC oficial BNA' },
+        anual:   { usd: 'USD 450', period: '/año', ars: '<span class="ars-amount">ARS 731.250</span>/año · ref. TC oficial BNA' }
       },
       full: {
-        mensual: { usd: 'USD 90', period: '/mes',  ars: 'Ref. ARS 146.250/mes · TC oficial BNA' },
-        anual:   { usd: 'USD 900', period: '/año', ars: 'Ref. ARS 1.462.500/año · TC oficial BNA' }
+        mensual: { usd: 'USD 90', period: '/mes',  ars: '<span class="ars-amount">ARS 146.250</span>/mes · ref. TC oficial BNA' },
+        anual:   { usd: 'USD 900', period: '/año', ars: '<span class="ars-amount">ARS 1.462.500</span>/año · ref. TC oficial BNA' }
       }
     };
     let isAnual = false;
