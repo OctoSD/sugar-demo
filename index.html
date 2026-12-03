@@ -32,14 +32,14 @@
       </div>
     </div>
 
-    <!-- Fila 1: acceso principal — Admin destacado -->
-    <div class="portal-cards" style="grid-template-columns:1fr 1.3fr 1fr;max-width:860px">
-      <a href="socio.html" class="portal-card">
-        <div class="portal-card-icon">🧑</div>
-        <div class="portal-card-title">Socio</div>
-        <div class="portal-card-sub">Perfil, tokens, catálogo, retiros, eventos y educación. La app del miembro del club.</div>
-        <div class="portal-card-badge">📱 Móvil</div>
-      </a>
+    <!-- Bloque 1 — ESCRITORIO DEL CLUB -->
+    <div style="display:flex;align-items:center;gap:14px;width:100%;max-width:860px;margin:4px 0 16px">
+      <div style="flex:1;height:1px;background:rgba(82,183,136,0.18)"></div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(82,183,136,0.7)">🖥️ Escritorio del club</div>
+      <div style="flex:1;height:1px;background:rgba(82,183,136,0.18)"></div>
+    </div>
+
+    <div class="portal-cards" style="grid-template-columns:1.3fr 1fr 1fr;max-width:860px;margin-bottom:28px">
       <a href="admin.html" class="portal-card" style="border-color:rgba(82,183,136,0.5);background:rgba(82,183,136,0.07);position:relative">
         <div style="position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-size:10px;font-weight:800;background:#52B788;color:#0A1A10;padding:3px 12px;border-radius:100px;letter-spacing:0.06em;text-transform:uppercase;white-space:nowrap">Panel principal</div>
         <div class="portal-card-icon">🛡️</div>
@@ -47,51 +47,45 @@
         <div class="portal-card-sub">Control completo del club: pedidos en vivo, socios, tokens, admisión, equipo, reportes y posición en la red.</div>
         <div class="portal-card-badge" style="border-color:rgba(82,183,136,0.4);color:#52B788">🖥️ Desktop · Comenzá aquí</div>
       </a>
-      <a href="admin-mobile.html" class="portal-card">
-        <div class="portal-card-icon">📊</div>
-        <div class="portal-card-title">Admin Móvil</div>
-        <div class="portal-card-sub">Vista rápida para el admin desde el celular. Pedidos, socios y tokens al instante.</div>
-        <div class="portal-card-badge">📱 Móvil</div>
-      </a>
-    </div>
-
-    <!-- Separador Equipo -->
-    <div style="display:flex;align-items:center;gap:14px;width:100%;max-width:860px;margin:4px 0 20px">
-      <div style="flex:1;height:1px;background:rgba(82,183,136,0.12)"></div>
-      <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(82,183,136,0.4)">Portal del Equipo</div>
-      <div style="flex:1;height:1px;background:rgba(82,183,136,0.12)"></div>
-    </div>
-
-    <!-- Fila 2: portales del equipo -->
-    <div class="portal-cards" style="grid-template-columns:1fr 1fr;max-width:580px;margin-bottom:40px">
-      <a href="equipo.html" class="portal-card">
-        <div class="portal-card-icon">👷</div>
-        <div class="portal-card-title">Equipo Móvil</div>
-        <div class="portal-card-sub">Armado de pedidos con timer, admisión de socios y entregas. Pensado para usar con el celular en el club.</div>
-        <div class="portal-card-badge">📱 Móvil</div>
-      </a>
       <a href="equipo-desk.html" class="portal-card">
         <div class="portal-card-icon">🖥️</div>
         <div class="portal-card-title">Equipo Escritorio</div>
         <div class="portal-card-sub">Centro de operaciones del día: pipeline de pedidos, admisión en curso, retiros, fichaje del turno y sesiones médicas REPROCANN.</div>
         <div class="portal-card-badge">🖥️ Desktop</div>
       </a>
-    </div>
-
-    <!-- Separador Cultivo -->
-    <div style="display:flex;align-items:center;gap:14px;width:100%;max-width:860px;margin:4px 0 20px">
-      <div style="flex:1;height:1px;background:rgba(82,183,136,0.12)"></div>
-      <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(82,183,136,0.4)">Portal del cultivador</div>
-      <div style="flex:1;height:1px;background:rgba(82,183,136,0.12)"></div>
-    </div>
-
-    <!-- Fila 3: Cultivo -->
-    <div class="portal-cards" style="grid-template-columns:1fr;max-width:380px;margin-bottom:36px">
       <a href="cultivo.html" class="portal-card" style="border-color:rgba(82,183,136,0.2);background:rgba(82,183,136,0.03)">
         <div class="portal-card-icon">🌱</div>
         <div class="portal-card-title">Cultivo</div>
         <div class="portal-card-sub">Panel del cultivador. Ciclo de plantas, lotes, cosechas y despachos al club.</div>
         <div class="portal-card-badge">🖥️ Desktop</div>
+      </a>
+    </div>
+
+    <!-- Bloque 2 — EN EL CELULAR -->
+    <div style="display:flex;align-items:center;gap:14px;width:100%;max-width:860px;margin:4px 0 16px">
+      <div style="flex:1;height:1px;background:rgba(82,183,136,0.12)"></div>
+      <div style="font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:rgba(82,183,136,0.4)">📱 En el celular</div>
+      <div style="flex:1;height:1px;background:rgba(82,183,136,0.12)"></div>
+    </div>
+
+    <div class="portal-cards" style="grid-template-columns:1fr 1fr 1fr;max-width:860px;margin-bottom:36px">
+      <a href="socio.html" class="portal-card">
+        <div class="portal-card-icon">🧑</div>
+        <div class="portal-card-title">Socio</div>
+        <div class="portal-card-sub">Perfil, tokens, catálogo, retiros, eventos y educación. La app del miembro del club.</div>
+        <div class="portal-card-badge">📱 Móvil</div>
+      </a>
+      <a href="admin-mobile.html" class="portal-card">
+        <div class="portal-card-icon">📊</div>
+        <div class="portal-card-title">Admin Móvil</div>
+        <div class="portal-card-sub">Vista rápida para el admin desde el celular. Pedidos, socios y tokens al instante.</div>
+        <div class="portal-card-badge">📱 Móvil</div>
+      </a>
+      <a href="equipo.html" class="portal-card">
+        <div class="portal-card-icon">👷</div>
+        <div class="portal-card-title">Equipo Móvil</div>
+        <div class="portal-card-sub">Armado de pedidos con timer, admisión de socios y entregas. Pensado para usar con el celular en el club.</div>
+        <div class="portal-card-badge">📱 Móvil</div>
       </a>
     </div>
 
@@ -110,7 +104,7 @@
       <div style="font-size:13px;color:rgba(255,255,255,0.55)">Planes desde <strong style="color:rgba(82,183,136,0.85)">Gratis</strong> (Plan Semilla, hasta 30 socios) · <strong style="color:rgba(82,183,136,0.85)">hola@octo.studio</strong></div>
       <div style="margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
         <a href="pricing.html" style="display:inline-block;padding:8px 22px;background:#52B788;color:#0A1A10;font-weight:800;font-size:13px;border-radius:8px;text-decoration:none;letter-spacing:0.02em">Ver planes →</a>
-        <a href="mailto:hola@octo.studio" style="display:inline-block;padding:8px 18px;border:1px solid rgba(82,183,136,0.35);color:rgba(82,183,136,0.8);font-size:13px;border-radius:8px;text-decoration:none;font-weight:600">Escribinos →</a>
+        <a href="https://wa.me/541133356455?text=Hola%20Sugar%2C%20quiero%20m%C3%A1s%20info%20para%20mi%20club" target="_blank" rel="noopener" style="display:inline-block;padding:8px 18px;border:1px solid rgba(82,183,136,0.35);color:rgba(82,183,136,0.8);font-size:13px;border-radius:8px;text-decoration:none;font-weight:600">💬 Escribinos por WhatsApp →</a>
       </div>
     </div>
 
