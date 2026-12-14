@@ -395,7 +395,7 @@
 
     <div class="logo">Sugar</div>
     <div class="subtitle">Planes para clubes de cannabis medicinal (REPROCANN)</div>
-    <div class="note"><strong>Precios en USD de referencia.</strong> El cobro se realiza siempre en <strong>pesos argentinos</strong> al tipo de cambio oficial BNA vigente.</div>
+    <div class="note"><strong>Precios en pesos argentinos.</strong> Pueden ajustarse por inflación o condiciones de mercado con aviso previo de <strong>30 días</strong>. Precio anual congelado 12 meses. <a href="https://sugarapp.com.ar/terminos#ajustes-precio" style="color:#F4D878;text-decoration:underline" target="_blank">Ver Términos</a>.</div>
 
     <!-- Billing toggle -->
     <div class="billing-toggle">
@@ -435,13 +435,13 @@
         <div class="featured-badge">Más elegido</div>
         <span class="plan-emoji">🌿</span>
         <div class="plan-name" style="color:#52B788">Brote</div>
-        <div class="plan-price" style="color:#52B788"><span id="brote-usd">USD 45</span><span class="period" id="brote-period">/mes</span></div>
-        <div class="plan-price-ars-ref" id="brote-ars" style="color:#95D5B2"><span class="ars-amount">ARS 73.125</span>/mes · ref. TC oficial BNA</div>
+        <div class="plan-price" style="color:#52B788"><span id="brote-usd">$ 73.000</span><span class="period" id="brote-period">/mes</span></div>
+        <div class="plan-price-ars-ref" id="brote-ars" style="color:#95D5B2"></div>
         <div class="anual-benefits" id="brote-benefits">
           <span class="benefit-chip">✓ 2 meses sin cargo</span>
           <span class="benefit-chip">✓ Precio congelado 12 meses</span>
         </div>
-        <div class="plan-socios" style="border-color:rgba(82,183,136,0.15)">31 a 120 socios activos</div>
+        <div class="plan-socios" style="border-color:rgba(82,183,136,0.15)">30 a 80 socios activos</div>
         <ul class="plan-features">
           <li class="ok"><span class="feat-icon">✓</span>Tokens y retiros</li>
           <li class="ok"><span class="feat-icon">✓</span>App del socio</li>
@@ -459,8 +459,8 @@
       <div class="plan-card">
         <span class="plan-emoji">🏭</span>
         <div class="plan-name" style="color:#F59E0B">Planta Full</div>
-        <div class="plan-price" style="color:#F59E0B"><span id="full-usd">USD 90</span><span class="period" id="full-period">/mes</span></div>
-        <div class="plan-price-ars-ref" id="full-ars" style="color:#FBBF24"><span class="ars-amount">ARS 146.250</span>/mes · ref. TC oficial BNA</div>
+        <div class="plan-price" style="color:#F59E0B"><span id="full-usd">$ 146.000</span><span class="period" id="full-period">/mes</span></div>
+        <div class="plan-price-ars-ref" id="full-ars" style="color:#FBBF24"></div>
         <div class="anual-benefits" id="full-benefits">
           <span class="benefit-chip">✓ 2 meses sin cargo</span>
           <span class="benefit-chip">✓ Precio congelado 12 meses</span>
@@ -595,8 +595,8 @@
         <div class="faq-a">Te avisamos por email cuando llegás al 80% del límite. Podés hacer upgrade en cualquier momento sin perder datos ni historial.</div>
       </div>
       <div class="faq-item">
-        <div class="faq-q">¿Por qué los precios están en dólares?</div>
-        <div class="faq-a">Para que el valor no se licúe con el tiempo. El cobro siempre se realiza en pesos argentinos al tipo de cambio oficial BNA vigente, que se actualiza el 1° de cada mes.</div>
+        <div class="faq-q">¿Los precios pueden aumentar?</div>
+        <div class="faq-a">Sí, pero con reglas claras. Aviso previo de 30 días por email antes de cualquier ajuste. Sin aumentos retroactivos. Precio anual congelado por 12 meses. Derecho a cancelar sin penalidad si no te sirve el ajuste. Máximo 2 ajustes por año. <a href="https://sugarapp.com.ar/terminos#ajustes-precio" target="_blank" style="color:#52B788">Ver Términos completos →</a></div>
       </div>
       <div class="faq-item">
         <div class="faq-q">¿Qué me conviene, mensual o anual?</div>
@@ -615,19 +615,20 @@
       <a href="onboarding/sugar-onboarding-01.html" class="bottom-cta-btn">Crear mi club →</a>
     </div>
 
-    <div class="footer">Demo navegable · precios de referencia en USD, cobro en ARS al TC BNA · Octo Studio</div>
+    <div class="footer">Demo navegable · precios en pesos argentinos · Octo Studio</div>
   </div>
 
   <script>
-    // Pricing v1 vigente — TC oficial BNA = 1.625 ARS/USD (2026-11-28, se actualiza el 1° de cada mes)
+    // Pricing v2.3 vigente (2026-12-10) — ARS redondeado al múltiplo de 1.000.
+    // USD interno (no display): Brote 45/450, Planta 65/650, Planta Full 90/900 @ TC 1.625.
     const pricing = {
       brote: {
-        mensual: { usd: 'USD 45', period: '/mes',  ars: '<span class="ars-amount">ARS 73.125</span>/mes · ref. TC oficial BNA' },
-        anual:   { usd: 'USD 450', period: '/año', ars: '<span class="ars-amount">ARS 731.250</span>/año · ref. TC oficial BNA' }
+        mensual: { usd: '$ 73.000', period: '/mes',  ars: '' },
+        anual:   { usd: '$ 731.000', period: '/año', ars: '' }
       },
       full: {
-        mensual: { usd: 'USD 90', period: '/mes',  ars: '<span class="ars-amount">ARS 146.250</span>/mes · ref. TC oficial BNA' },
-        anual:   { usd: 'USD 900', period: '/año', ars: '<span class="ars-amount">ARS 1.462.500</span>/año · ref. TC oficial BNA' }
+        mensual: { usd: '$ 146.000', period: '/mes',  ars: '' },
+        anual:   { usd: '$ 1.463.000', period: '/año', ars: '' }
       }
     };
     let isAnual = false;
